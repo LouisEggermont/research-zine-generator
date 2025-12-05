@@ -1,0 +1,62 @@
+{
+  "format": "A5-portrait",
+  "printReady": true,
+  "title": "Photo Essay",
+  "cover": {
+    "type": "image",
+    "image": "images/input/cover.JPG"
+  },
+  "pages": [
+    {
+      "type": "text",
+      "title": "Introduction",
+      "content": "This photo essay demonstrates the various page layouts available in the Typst zine generator.\n\nYou'll see single images, image-text combinations, and grids—all configured through simple JSON.",
+      "align": "left"
+    },
+    {
+      "type": "image",
+      "image": "images/input/photo1.JPG",
+      "caption": "A quiet moment captured on film"
+    },
+    {
+      "type": "image-text",
+      "image": "images/input/photo2.JPG",
+      "text": "Images and text can be combined in different layouts. This demonstrates the 'image-top' layout where the photo sits above the text.\n\nYou can also choose 'image-bottom', 'image-left', or 'image-right' layouts.",
+      "layout": "image-top"
+    },
+    {
+      "type": "image-text",
+      "image": "images/input/photo3.JPG",
+      "text": "This page uses the 'image-left' layout.\n\nThe image takes up the left column while text flows on the right. Perfect for creating magazine-style layouts.",
+      "layout": "image-left"
+    },
+    {
+      "type": "grid",
+      "images": [
+        "images/input/photo4.JPG",
+        "images/input/photo5.JPG",
+        "images/input/photo6.JPG",
+        "images/input/photo7.JPG"
+      ],
+      "columns": 2,
+      "gap": 3,
+      "captions": [
+        "Top left",
+        "Top right",
+        "Bottom left",
+        "Bottom right"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Conclusion",
+      "content": "This example demonstrates how flexible the JSON format is for creating photo-rich publications.\n\nThe 'printReady' flag is set to true, so this zine includes crop marks and bleed for professional printing.",
+      "align": "left"
+    }
+  ],
+  "backCover": {
+    "type": "image",
+    "image": "images/input/back.JPG"
+  }
+}
+
